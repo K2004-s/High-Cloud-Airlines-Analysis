@@ -134,17 +134,6 @@ Key SQL operations:
 
 ---
 
-## 👩‍💻 Team Members
-
-- Runali Ghungrud
-- Sanjivani Meshram
-- Manas Bhargava
-- Monish G
-- Kartiki Kshirsagar
-- Vijaya Karunasagar
-
----
-
 ## 🏁 Conclusion
 
 The Flight Delay Analysis project demonstrates how data analytics tools can transform millions of flight records into meaningful operational insights.
